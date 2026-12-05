@@ -1,11 +1,10 @@
-# Telegram Proxies — updated 2026-12-04 22:52 UTC
-# Total: 39
+# Telegram Proxies — updated 2026-12-05 03:57 UTC
+# Total: 38
 
 tg://proxy?server=167.233.184.82&port=8585&secret=7gAAAAAAAAAAAAAAAAAAAAA=
 tg://proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 tg://proxy?server=194.120.230.106&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 tg://proxy?server=194.120.230.120&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-tg://proxy?server=37.27.244.185&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=5.222.35.110&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=5.222.35.117&port=8443&secret=dd104462821249bd7ac519130220c25d09
