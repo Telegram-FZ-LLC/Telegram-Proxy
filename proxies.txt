@@ -1,41 +1,42 @@
-# Telegram Proxies — updated 2026-12-17 15:28 UTC
-# Total: 38
+# Telegram Proxies — updated 2026-12-17 20:07 UTC
+# Total: 39
 
-tg://proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=65.109.106.179&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+tg://proxy?server=65.21.227.250&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 tg://proxy?server=85.133.196.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.219.42&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=Fable.paperteapot.com&port=443&secret=ee1450a7ccbe93c8527fda1cb3541f129b6661626c652e7061706572746561706f742e636f6d
+tg://proxy?server=91.107.140.144&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 tg://proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
-tg://proxy?server=Rudmoain.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 tg://proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90
 tg://proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
+tg://proxy?server=amber.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced31616d6265722e646f726e61766f6c742e636f6d
+tg://proxy?server=anchorpolar.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b838100616e63686f72706f6c61722e6272656e6b746563682e636f6d
+tg://proxy?server=apple.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d
 tg://proxy?server=auroravalley.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006175726f726176616c6c65792e6272656e6b746563682e636f6d
+tg://proxy?server=autumn.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced31617574756d6e2e646f726e61766f6c742e636f6d
+tg://proxy?server=azure.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c617a7572652e76616c656e6361726f6173742e636f6d
 tg://proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 tg://proxy?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=fablegarden.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c6661626c6567617264656e2e76616c656e6361726f6173742e636f6d
+tg://proxy?server=embercrystal.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c656d6265726372797374616c2e76616c656e6361726f6173742e636f6d
 tg://proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-tg://proxy?server=galaxy.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c67616c6178792e76616c656e6361726f6173742e636f6d
-tg://proxy?server=harvestlunar.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c686172766573746c756e61722e76616c656e6361726f6173742e636f6d
 tg://proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca
 tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=light.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c6c696768742e76616c656e6361726f6173742e636f6d
-tg://proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=mist.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006d6973742e6272656e6b746563682e636f6d
+tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
 tg://proxy?server=mohsen.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=mosshONey.ashwren.xyz&port=8443&secret=ee801b67c6a7ac77c031e32ba25b838100706574726f766963682e7275
-tg://proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 tg://proxy?server=oasissapphire.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006f6173697373617070686972652e6272656e6b746563682e636f6d
 tg://proxy?server=plum.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced31706c756d2e646f726e61766f6c742e636f6d
-tg://proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 tg://proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=sprucesieRra.silkgalaxy.click&port=8443&secret=ee1450a7ccbe93c8527fda1cb3541f129b7370727563657369657272612e73696c6b67616c6178792e636c69636b
 tg://proxy?server=sun.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced3173756e2e646f726e61766f6c742e636f6d
-tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
+tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
+tg://proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
+tg://proxy?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ
