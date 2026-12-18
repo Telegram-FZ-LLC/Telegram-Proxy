@@ -1,4 +1,4 @@
-# Telegram Proxies — updated 2026-12-18 20:53 UTC
+# Telegram Proxies — updated 2026-12-18 23:59 UTC
 # Total: 42
 
 tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
