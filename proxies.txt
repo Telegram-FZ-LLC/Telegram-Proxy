@@ -1,4 +1,4 @@
-# Telegram Proxies — updated 2026-12-20 22:00 UTC
+# Telegram Proxies — updated 2026-12-21 01:41 UTC
 # Total: 43
 
 tg://proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
