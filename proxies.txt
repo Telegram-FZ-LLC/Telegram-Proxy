@@ -1,21 +1,28 @@
-# Telegram Proxies — updated 2026-12-25 16:04 UTC
-# Total: 32
+# Telegram Proxies — updated 2026-12-25 21:44 UTC
+# Total: 39
 
 tg://proxy?server=178.105.210.70&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=178.105.218.155&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=178.105.221.129&port=8443&secret=104462821249bd7ac519130220c25d09
-tg://proxy?server=2.28.74.20&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
 tg://proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=65.109.106.179&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+tg://proxy?server=65.21.227.204&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 tg://proxy?server=85.133.196.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.219.37&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-tg://proxy?server=85.133.219.47&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=91.107.180.53&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+tg://proxy?server=Ariobarzanes.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=api.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
-tg://proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+tg://proxy?server=arash-kamangir.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c
+tg://proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65
 tg://proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70
 tg://proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275
 tg://proxy?server=cdncove.com&port=443&secret=eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275
@@ -23,13 +30,13 @@ tg://proxy?server=cdncrest.org&port=443&secret=eef552bc71f558e74dcdd4300a950b493
 tg://proxy?server=cdnlagoon.com&port=443&secret=ee60ebbcabdb276d7f300c633af3ae2449686f66662e7275
 tg://proxy?server=cdnmarina.com&port=443&secret=ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275
 tg://proxy?server=cdnpulse.org&port=443&secret=ee7e185e117250b203d3b1524c9199e5b0686f66662e7275
-tg://proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-tg://proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=megaconnect.click&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
 tg://proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=online.prxtg.top&port=443&secret=eeb0e34b2c1bef72ac06b44351571b978e6f6e6c696e652e70727874672e746f70
-tg://proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+tg://proxy?server=pooriyaye-vali.ir.igakwvwa.info,&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
+tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
 tg://proxy?server=web.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
+tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
